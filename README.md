@@ -17,7 +17,7 @@ Beyond the screen, I balance my technical side with a passion for digital art an
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript, Python, C#, PHP, HTML5, CSS3 |
+| **Languages** | JavaScript, TypeScript, Python, Go, C#, PHP, HTML5, CSS3 |
 | **Frameworks & Libraries** | React, Next.js, React Native, TailwindCSS |
 | **Databases & Backend** | MySQL, PostgreSQL, Supabase |
 | **DevOps & Cloud** | AWS (EC2, S3), Git, Ubuntu CLI |
